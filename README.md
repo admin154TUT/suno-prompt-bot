@@ -1,8 +1,8 @@
-# Suno Prompt — extract style and prompt from a track
+# Скачать песню из ИИ бесплатно — @SunoPromptHelperBot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@SunoPromptHelperBot-2CA5E0?logo=telegram)](https://t.me/SunoPromptHelperBot?start=s_gh)
 
-**Suno Prompt** (@SunoPromptHelperBot) pulls the prompt out of a track: Style of Music, tags and lyrics in one TXT. Useful to reproduce a sound or to make a similar track.
+**Скачать песню из ИИ бесплатно** (@SunoPromptHelperBot) pulls the prompt out of a track: Style of Music, tags and lyrics in one TXT. Useful to reproduce a sound or to make a similar track.
 
 **Bot:** [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot?start=s_gh)
 
